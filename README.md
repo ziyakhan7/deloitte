@@ -45,3 +45,11 @@ Skills Demonstrated
 Platform
 
 Forage – Deloitte Technology Job Simulation
+### Screenshots
+
+![Project Screenshot 1](screenshot-1794591032177.png)
+![Project Screenshot 2](screenshot-1794591063789.png)
+
+### Certificate 
+
+[Click here to view the Deloitte Certificate](deloitte%20certificate%20%281%29.pdf)
